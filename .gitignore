@@ -1,0 +1,52 @@
+# Eclipse-specific files
+.project
+.classpath
+
+.settings/
+*.launch
+*.prefs
+
+# Maven-specific files
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/wrapper/maven-wrapper.jar # If you use Maven Wrapper
+
+# Gradle-specific files (if using Gradle instead of Maven)
+.gradle/
+build/
+
+# Log files
+*.log
+logs/
+
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Temporary files
+*.tmp
+temp/
+
+# IDE-specific files (other than Eclipse)
+.idea/ # IntelliJ IDEA
+*.iml # IntelliJ IDEA
+.vscode/ # VS Code
+
+# Spring Boot specific
+/src/main/resources/application.properties.example # Or application.yml.example
+/src/main/resources/application-dev.properties # Or application-dev.yml, etc. (for environment-specific configs you don't want to commit)
+
+# Other
+.DS_Store # macOS specific
+Thumbs.db # Windows specific
+/.metadata/
